@@ -100,3 +100,8 @@ Terminal 3
     cd streamlit
     streamlit run ui.py
     (Now not use)(when use gpt) PYTHONNOUSERSITE=1 python -m streamlit run ui.py
+
+## License
+
+This project is licensed under the GNU Affero General Public License v3.0 (AGPL-3.0). See [LICENSE](LICENSE).
+Third-party code included in this repository (CLRNet, OpenAI CLIP, the original FastAPI/Streamlit template) keeps its own license; see [NOTICE](NOTICE).
