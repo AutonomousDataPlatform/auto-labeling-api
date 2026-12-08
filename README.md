@@ -105,3 +105,9 @@ Terminal 3
 
 This project is licensed under the GNU Affero General Public License v3.0 (AGPL-3.0). See [LICENSE](LICENSE).
 Third-party code included in this repository (CLRNet, OpenAI CLIP, the original FastAPI/Streamlit template) keeps its own license; see [NOTICE](NOTICE).
+
+To check the licenses of the packages the servers actually use (including their dependencies), run the license inventory with the Python of each runtime environment. It reads only installed package metadata and exits with 1 if a strong-copyleft package other than Ultralytics is found:
+
+    cd fastapi-model-serving
+    python tools/license_inventory.py --entry fastapi/server.py --entry streamlit/ui.py --md licenses_server_ui.md
+    python tools/license_inventory.py --entry LaneDetection/server.py --md licenses_lane.md   # lane server environment
